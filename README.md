@@ -1,91 +1,119 @@
-# Event Management System - DBMS Project
+# 🎉 Event Management System
 
-This repository contains a DBMS course project based on an **Event Management System**.  
-The project focuses on designing a database system for managing events, users, venues, catering, decorations, and programmes.
+The **Event Management System** is a database management project developed as part of a DBMS course. It demonstrates the design and implementation of a relational database for managing event-related information, including users, venues, catering services, decorations, and event programmes.
 
-## Project Overview
+The project emphasizes fundamental database design principles, SQL programming, and relational database concepts through a structured event management scenario.
 
-The Event Management System is designed to store and manage information related to different events.  
-Each event has an event ID, type, date, and related user information. The system also stores details about venue, catering, decoration, and programme arrangements for each event.
+---
 
-## Main Entities
+## 📖 Project Overview
+
+Managing events involves coordinating multiple services and maintaining large amounts of information. This project presents a database solution that organizes event details into related tables, making it easier to store, retrieve, and manage data efficiently.
+
+Each event is associated with users, venue information, catering arrangements, decorations, and programme schedules through well-defined database relationships.
+
+---
+
+## 📂 Database Structure
+
+The system is designed around the following core entities:
 
 - Event
-- Users
+- User
 - Venue
 - Catering
 - Decoration
 - Programme
 
-## Project Contents
+These entities are connected through primary and foreign key relationships to ensure data consistency and minimize redundancy.
 
-This project includes:
+---
 
-- Project introduction
-- Project description
-- ER diagram
-- Normalization
-- Table creation
-- Data insertion
-- SQL query writing
-- Relational algebra
-- Conclusion
+## 📁 Repository Contents
 
-## Database Concepts Used
+The repository includes the complete project documentation and SQL implementation, including:
 
-- Entity Relationship Diagram
-- Normalization
-- Primary Key
-- Foreign Key
-- DDL commands
-- DML commands
+- Project overview
+- Database design
+- Entity Relationship (ER) Diagram
+- Database normalization
+- Table creation scripts
+- Sample data insertion
 - SQL queries
-- Subqueries
+- Relational algebra expressions
+- Project conclusion
+
+---
+
+## 💡 Database Concepts
+
+The project demonstrates several core DBMS concepts, including:
+
+- Entity Relationship Modeling
+- Database Normalization
+- Primary and Foreign Keys
+- Data Definition Language (DDL)
+- Data Manipulation Language (DML)
+- SQL Query Development
+- Table Relationships
 - Joins
 - Views
 - Relational Algebra
 
-## SQL Operations Included
+---
 
-The project contains examples of:
+## 🛠️ SQL Implementation
 
-- Creating tables
-- Inserting data
-- Retrieving event records
-- Retrieving user information
-- Calculating decoration cost
-- Retrieving catering menu details
-- Using INNER JOIN
-- Using LEFT JOIN
-- Using RIGHT JOIN
-- Using FULL OUTER JOIN
-- Creating and viewing SQL views
+The SQL scripts included in the project cover various database operations, such as:
 
-## Tools Used
+- Creating database tables
+- Populating tables with sample data
+- Retrieving event and user information
+- Managing catering and decoration records
+- Calculating event-related costs
+- Performing different types of joins
+- Creating SQL views
+- Writing complex queries using subqueries
+
+---
+
+## 💻 Technologies Used
 
 - Oracle SQL
-- Oracle Database Express Edition 10g
-- DBMS concepts
+- Oracle Database Express Edition (10g)
+- Relational Database Management System (RDBMS)
 
+---
 
-## Team Members
+## 🎯 Learning Outcomes
 
-- Samiha Chowdhury 
-- Tasfiah Tasnim Mrinmoyee 
-- Khan Abrar Muhtadi 
-- Mostafizur Rahman 
+This project provided practical experience in:
 
-## Note
+- Designing relational databases
+- Building ER diagrams
+- Applying normalization techniques
+- Writing SQL statements
+- Managing relationships between tables
+- Querying and manipulating data
+- Using joins and views to retrieve meaningful information
 
-This project was completed as part of the **Introduction to Database** course at **American International University - Bangladesh**.  
-It is a DBMS course project created to demonstrate database design, ER modeling, normalization, table creation, data insertion, SQL query writing, joins, views, and relational algebra.
+---
 
-This repository is intended to show the project work and learning outcomes.
+## 👨‍💻 Team Members
 
-## Conclusion
+- Tasfiah Tasnim Mrinmoyee
+- Samiha Chowdhury
+- Khan Abrar Muhtadi
+- Mostafizur Rahman
 
-The Event Management System project shows how database concepts can be used to organize and manage event-related information. The system stores event details, user records, venue information, catering details, decoration costs, and programme schedules.
+---
 
-Through this project, we practiced designing an ER diagram, normalizing database tables, creating tables using SQL, inserting sample data, writing queries, using joins, creating views, and applying relational algebra.
+## 📌 Academic Information
 
-Overall, the project helps simplify the process of storing and retrieving event management data in a structured database system.
+This project was completed as part of the **Introduction to Database Management Systems (DBMS)** course at **American International University-Bangladesh (AIUB)**. It serves as a demonstration of database analysis, design, and implementation using Oracle SQL.
+
+---
+
+## 📄 Summary
+
+The Event Management System illustrates how a relational database can efficiently organize and manage event-related information. Through the application of database design principles and SQL programming, the project demonstrates a structured approach to storing, maintaining, and retrieving data while reinforcing essential DBMS concepts.
